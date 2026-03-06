@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Agri-Predict",
+    "slug": "agri-predict-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#16a34a",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.agripredict.app",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Allow Agri-Predict to access your photos for crop disease detection",
+        "NSCameraUsageDescription": "Allow Agri-Predict to use your camera to capture crop images for disease analysis"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#16a34a"
+      },
+      "package": "com.agripredict.app",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Agri-Predict to access your photos for crop disease detection",
+          "cameraPermission": "Allow Agri-Predict to use your camera to capture crop images"
+        }
+      ]
+    ]
+  }
+}
